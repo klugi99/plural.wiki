@@ -1,0 +1,1 @@
+Ab 55 Jahren kann jeder entscheiden, wie schnell er pensioniert werden möchte.
