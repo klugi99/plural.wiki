@@ -1,0 +1,1 @@
+Ein fliessender Übergang von der Beschäftigung zur Rente wird ermöglicht. Denn die Menschen altern unterschiedlich schnell und sind unterschiedlich leistungsfähig.
