@@ -1,0 +1,1 @@
+Das aktuelle Pensionsalter entspricht nicht den unterschiedlichen Bedürfnissen der Bürger und der Wirtschaft. Wir möchten zu einem System wechseln, in dem jeder in seiner eigenen Geschwindigkeit den Weg in die Pension vornehmen kann.
